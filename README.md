@@ -1,17 +1,76 @@
-**Introduction**
-The *High Cloud Airline Dashboard* is a data analytics solution developed using a pre-provided airline dataset to improve visibility into operational and business performance. Rather than relying on live system integrations, the project focuses on transforming structured historical data into actionable insights through an interactive dashboard.
 
-**Project Goals**
-The primary goal is to demonstrate how data can be leveraged to uncover trends, optimize decision-making, and enhance reporting efficiency. It aims to provide a clear, consolidated view of airline performance metrics while showcasing analytical capabilities using the given dataset.
+# High Cloud Airlines – Power BI Dashboard
 
-**Core Features**
-The dashboard includes key performance indicators such as total passengers, flight counts, load factor, and year-over-year growth. It supports filtering by route (source–destination), time period, and distance categories (e.g., short-haul, long-haul). Visual elements such as trend lines, top routes, and comparative charts enable users to quickly identify patterns and anomalies.
+## Project Overview
+This project focuses on analyzing airline operations and passenger travel patterns using Microsoft Power BI. The dashboard provides insights into load factors, airline performance, passenger preferences, flight routes, and geographical distribution.
 
-**Technical Overview**
-The solution is built using data visualization tools like Tableau or Power BI, with the dataset serving as the primary data source. Data preparation involves cleaning, aggregation, and calculated fields (e.g., load factor, growth rates). Since the project is dataset-driven, it does not rely on real-time pipelines but emphasizes analytical modeling and dashboard design best practices.
+## Tools & Technologies
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Visualization
 
-**Stakeholder Benefits**
-For analysts and trainees, the dashboard provides a practical demonstration of transforming raw data into insights. Management-level users can still interpret trends and performance indicators for strategic understanding, even in a simulated environment.
+## Dashboard Pages
 
-**Project Impact**
-By utilizing a structured dataset, the project highlights the potential of data analytics in airline operations. It addresses challenges such as data interpretation and reporting clarity, serving as a strong foundation for future real-time, production-grade dashboard implementations.
+### 1. Main Dashboard
+- Central navigation page.
+- Provides access to different dashboard sections.
+
+### 2. Summary
+- Load Factor Trend
+- Carrier-wise Load Factor
+- Top 10 Carrier – Passenger Preferences
+- Top 5 From-To City Routes
+- Day-wise Load Factor
+- Distance-wise Flights
+- Year-over-Year (YoY) Growth
+
+### 3. Airlines
+- Top 5 Freight Carriers
+- Top 5 Mail Carriers
+- Top 5 Passenger Carriers
+
+### 4. Geography
+- Top 5 Cities
+- Top 5 Least Popular States
+- Top 10 Popular States
+- Top 5 Most Visited Countries (Map Visualization)
+
+### 5. KPIs
+- Dedicated KPI section with interactive filters.
+
+### 6. Business Insights
+- Additional insights presented through dedicated report pages.
+
+## Key Objectives
+- Analyze airline load factor trends.
+- Compare airline performance across different carrier categories.
+- Identify popular flight routes and passenger preferences.
+- Understand geographical travel patterns.
+- Analyze year-over-year growth.
+- Support data-driven decision-making through interactive dashboards.
+
+## Key Features
+- Interactive dashboard navigation.
+- Dynamic filters and slicers.
+- Multiple chart types for effective data visualization.
+- Geographical analysis using map visualization.
+- Year-over-year performance analysis.
+
+## Skills Demonstrated
+- Data Analysis
+- Data Visualization
+- Power BI Dashboard Development
+- DAX Calculations
+- Business Intelligence
+- KPI Reporting
+- Analytical Thinking
+
+## Conclusion
+This project demonstrates how Power BI can transform airline operational data into meaningful business insights. It helps analyze airline performance, passenger preferences, flight patterns, and geographical trends through interactive visualizations.
+
+---
+
+**Project:** High Cloud Airlines Dashboard  
+**Tool:** Microsoft Power BI  
+**Category:** Data Analytics & Business Intelligence
